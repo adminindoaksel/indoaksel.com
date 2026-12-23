@@ -774,7 +774,7 @@ input[type="file"]::file-selector-button {
     type="file"
     id="buktiWA1"
     name="buktiWA1"
-    accept=".jpg,.jpeg,image/jpeg"
+    accept="image/*"
     required
   >
 </div>
@@ -787,7 +787,7 @@ input[type="file"]::file-selector-button {
     type="file"
     id="buktiWA2"
     name="buktiWA2"
-    accept=".jpg,.jpeg,image/jpeg"
+    accept="image/*"
     required
   >
 </div>
@@ -800,7 +800,7 @@ input[type="file"]::file-selector-button {
     type="file"
     id="buktiWA3"
     name="buktiWA3"
-    accept=".jpg,.jpeg,image/jpeg"
+    accept="image/*"
     required
   >
 </div>
@@ -813,7 +813,7 @@ input[type="file"]::file-selector-button {
     type="file"
     id="buktiWA4"
     name="buktiWA4"
-    accept=".jpg,.jpeg,image/jpeg"
+    accept="image/*"
     required
   >
   </div>
@@ -826,7 +826,7 @@ input[type="file"]::file-selector-button {
     type="file"
     id="buktiWA5"
     name="buktiWA5"
-    accept=".jpg,.jpeg,image/jpeg"
+    accept="image/*"
     required
   >
   </div>
@@ -870,11 +870,11 @@ Pelaksanaan:
        _KUOTA TERBATAS !_
 
 *📝 DAFTAR SEKARANG:*
-https://www.indoaksel.com/pendaftaran`;
+https://www.indoaksel.com/pendaftaran
 
 ✅ *Lembaga Resmi Pusdiklat*
 INDOAKSEL || indoaksel.com
-WA: +6285215550011
+WA: +6285215550011`;
 
   try {
     await navigator.clipboard.writeText(teksPesan);
@@ -1370,14 +1370,12 @@ window.location.href = "https://indoaksel.com/ikuti-saluran-whatsapp";
       });
     }
 
-    async function kompresGambar(file, batasByte = 5 * 1024) {
+    async function kompresGambar(file, batasByte = 1000 * 1024) {
       if (!(file instanceof File)) {
         throw new Error("Berkas gambar tidak valid.");
       }
 
-      if (!["image/jpeg", "image/jpg"].includes(file.type)) {
-        throw new Error("Gambar harus berformat JPG atau JPEG.");
-      }
+      
 
       const gambar = await muatGambar(file);
 
@@ -1425,8 +1423,8 @@ window.location.href = "https://indoaksel.com/ikuti-saluran-whatsapp";
       }
 
       throw new Error(
-        "Ukuran gambar belum dapat mencapai 5 KB. " +
-        "Silakan gunakan gambar yang lebih kecil."
+        "Ukuran gambar maksimal 1MB. " +
+        "Silakan pilih gambar lain."
       );
     }
 
