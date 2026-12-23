@@ -736,7 +736,7 @@ input[type="file"]::file-selector-button {
   
   <div class="preview-informasi">
     <div id="previewPesan">
-      Izin menyampaikan Bapak/Ibu. Dalam rangka mendukung peningkatan dan pengembangan kompetensi pegawai, kami informasikan adanya kegiatan:
+      Izin menyampaikan Bapak/Ibu. Dalam rangka mendukung peningkatan dan pengembangan kompetensi pegawai, dipersilakan mengikuti kegiatan:
       <br><br>
       <strong>📢 PELATIHAN NASIONAL BERSERTIFIKAT 40 JP GRATIS !</strong><br>
       <strong>Tema:</strong><br>
@@ -752,6 +752,10 @@ input[type="file"]::file-selector-button {
       <br><br>
       <strong>📝 DAFTAR SEKARANG:</strong><br>
       https://www.indoaksel.com/pendaftaran
+      <br><br>
+      ✅ <strong>Lembaga Resmi Pusdiklat</strong><br>
+      INDOAKSEL || indoaksel.com<br>
+      WA: +6285215550011
     </div>
   </div>
 
@@ -851,7 +855,7 @@ const previewPesan = document.getElementById("previewPesan");
 const notifikasiSalin = document.getElementById("notifikasiSalin");
 
 tombolSalin.addEventListener("click", async function () {
-  const teksPesan = `Izin menyampaikan Bapak/Ibu. Dalam rangka mendukung peningkatan dan pengembangan kompetensi pegawai, kami informasikan adanya kegiatan:
+  const teksPesan = `Izin menyampaikan Bapak/Ibu. Dalam rangka mendukung peningkatan dan pengembangan kompetensi pegawai, dipersilakan mengikuti kegiatan:
   
 *📢 PELATIHAN NASIONAL BERSERTIFIKAT 40 JP GRATIS !*
 *Tema:*
@@ -867,6 +871,10 @@ Pelaksanaan:
 
 *📝 DAFTAR SEKARANG:*
 https://www.indoaksel.com/pendaftaran`;
+
+✅ *Lembaga Resmi Pusdiklat*
+INDOAKSEL || indoaksel.com
+WA: +6285215550011
 
   try {
     await navigator.clipboard.writeText(teksPesan);
